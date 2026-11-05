@@ -1,0 +1,19 @@
+# Environment variables & secrets
+.env
+.env.*
+*.env
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Testing & Logs
+.pytest_cache/
+*.log
